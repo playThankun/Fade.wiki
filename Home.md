@@ -10,7 +10,3 @@ Namespace Support: Perfectly distinguishes between modded entities (mod:entity) 
 
 📖 Getting Started
 [Installation Guide](https://github.com/playThankun/Fade/wiki/Installation)
-
-[Configuration Guide](https://www.google.com/search?q=Configuration)
-
-[Advanced Filtering](https://www.google.com/search?q=Filtering-Guide)
