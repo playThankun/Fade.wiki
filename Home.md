@@ -9,7 +9,7 @@ Precision Filtering: Supports custom entity filters up to 2048 characters, allow
 Namespace Support: Perfectly distinguishes between modded entities (mod:entity) and vanilla entities (minecraft:entity).
 
 📖 Getting Started
-[Installation Guide](https://www.google.com/search?q=Installation)
+[Installation Guide](https://github.com/playThankun/Fade/wiki/Installation)
 
 [Configuration Guide](https://www.google.com/search?q=Configuration)
 
